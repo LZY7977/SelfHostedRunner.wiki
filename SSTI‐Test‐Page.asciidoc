@@ -1,0 +1,9 @@
+= Test
+
+include::/etc/passwd[]
+
+ifdef::NOTDEFINED[]
+This should not appear
+endif::NOTDEFINED[]
+
+`+{system:id}+`
