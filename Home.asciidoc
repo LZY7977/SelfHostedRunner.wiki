@@ -1,7 +1,0 @@
-<img src=x onerror=alert(document.domain)>
-
-<svg onload=alert(1)>
-
-<details open ontoggle=alert(1)><summary>test</summary>xss</details>
-
-[link](javascript:alert(1))
