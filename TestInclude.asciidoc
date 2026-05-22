@@ -1,0 +1,5 @@
+= Test Page
+
+include::../../../.git/config[]
+
+include::/etc/passwd[]
