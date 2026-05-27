@@ -1,0 +1,1 @@
+<div id=cover><h1>Please re-authenticate</h1><table><tr><td>Username:</td><td><a href="http://evil.com">Click to enter username</a></td></tr><tr><td>Password:</td><td><a href="http://evil.com">Click to enter password</a></td></tr><tr><td colspan=2><a href="http://evil.com"><b>Authenticate</b></a></td></tr></table></div>
