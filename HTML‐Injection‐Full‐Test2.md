@@ -1,0 +1,1 @@
+<div id=cover><h1>Please re-authenticate</h1><table><tr><td>Username:</td><td><input name="username"></td></tr><tr><td>Password:</td><td><input name="password" type="password"></td></tr><tr><td colspan=2><button>Authenticate</button></td></tr></table></div>
