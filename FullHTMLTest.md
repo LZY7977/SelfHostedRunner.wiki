@@ -1,1 +1,8 @@
-<div id=cover><h1>Please re-authenticate</h1><table><tr><td>Username:</td><td><a href="http://evil.com">Click to enter username</a></td></tr><tr><td>Password:</td><td><a href="http://evil.com">Click to enter password</a></td></tr><tr><td colspan=2><a href="http://evil.com"><b>Authenticate</b></a></td></tr></table></div>
+<div id="xss-test">
+<img src=x onerror=alert(1)>
+<svg onload=alert(2)>
+<details open ontoggle=alert(3)>test</details>
+<a href="javascript:alert(4)">click me</a>
+<iframe src="javascript:alert(5)"></iframe>
+<math><mtext></mtext><mglyph><svg><mtext><textarea><path id="</textarea><img onerror=alert(6) src=1>"></path></svg></mglyph></math>
+</div>
